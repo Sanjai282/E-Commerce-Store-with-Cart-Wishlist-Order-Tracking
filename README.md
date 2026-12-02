@@ -1,6 +1,4 @@
-# 🇮🇳 BharatBazaar - Premium Indian E-Commerce Store
-### Optimized & Enhanced with Full Indian Localization, Multi-Method Payments, Real-Time Courier Tracking & GST Invoicing
-
+#  E-Commerce Store
 [![Node.js](https://img.shields.io/badge/Node.js-v18+-green.svg)](https://nodejs.org/)
 [![React](https://img.shields.io/badge/React-v19-blue.svg)](https://reactjs.org/)
 [![Express](https://img.shields.io/badge/Express-v4.18-blue.svg)](https://expressjs.com/)
