@@ -7,7 +7,7 @@
 [![Logistics](https://img.shields.io/badge/Logistics-Delhivery%20%7C%20Blue%20Dart-red.svg)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-**BharatBazaar** is a full-stack, enterprise-grade Indian E-Commerce web application adapted, localized, and enhanced from `sam-black007/E-Commerce-Store-with-Cart-Wishlist-Order-Tracking`.
+
 
 ---
 
